@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hudaa Crochet Gallery</title>
+<meta name="claude:search" content="Hudaa Crochet Gallery is a handmade crochet portfolio and image gallery with yarn, hooks and flowers floating over a purple and pink background. Upload photos of handmade crochet bags, dresses, cardigans, hats and flowers, then browse, search, filter by category and view them in a lightbox. Lavender and soft pink design; images are saved in the browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&family=Dancing+Script:wght@600;700&display=swap">
+<style>
+:root{--bg:#faf7fd;--surf:#fff;--ink:#2d2540;--mute:#6f6585;--lil:#b9a3e3;--lav:#8a6fc7;--deep:#5b42a0;--pink:#f7d6e6;--pink2:#e9a9c7;--line:#e6dcf3;--tint:#f1eafb;--sh:0 10px 30px rgba(91,66,160,.12);--g1:#cbb0f7;--g2:#f4b8da;--g3:#a98be8;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17121f;--surf:#221a31;--ink:#f1eafb;--mute:#b3a7c9;--lil:#8a6fc7;--lav:#b9a3e3;--deep:#d3c3f3;--pink:#4a2a3e;--pink2:#e9a9c7;--line:#3a2f52;--tint:#2b2140;--sh:0 10px 30px rgba(0,0,0,.4);--g1:#2a1744;--g2:#4a1f45;--g3:#1d1033;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17121f;--surf:#221a31;--ink:#f1eafb;--mute:#b3a7c9;--lil:#8a6fc7;--lav:#b9a3e3;--deep:#d3c3f3;--pink:#4a2a3e;--pink2:#e9a9c7;--line:#3a2f52;--tint:#2b2140;--sh:0 10px 30px rgba(0,0,0,.4);--g1:#2a1744;--g2:#4a1f45;--g3:#1d1033;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.6 var(--sans);min-height:100vh;background:radial-gradient(600px 500px at 90% 8%,rgba(255,255,255,.5),transparent 70%),radial-gradient(700px 600px at 5% 70%,rgba(255,255,255,.3),transparent 70%),linear-gradient(135deg,var(--g1),var(--g2) 50%,var(--g3)) fixed}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--g1)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--lav);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.btn{border:0;border-radius:999px;padding:14px 28px;font-size:17px;font-weight:600;background:var(--deep);color:#fff;transition:transform .2s,box-shadow .2s}
+:root[data-theme="dark"] .btn{color:#17121f}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.btn.ghost{background:transparent;color:var(--deep);border:1.5px solid var(--lil)}
+.btn.danger{background:#c0476f;color:#fff}
+.btn.sm{padding:8px 16px;font-size:14px}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.logo{font:700 38px/1 "Dancing Script",cursive;color:var(--deep);text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:17px;font-weight:500}
+.links a:hover,.links a.on{background:var(--tint);color:var(--deep)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+@media(max-width:760px){.burger{display:block}.links{position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:12px 20px 20px;border-bottom:1px solid var(--line);display:none}.links.open{display:flex}.logo{margin-right:auto}}
+/* views */
+.view{display:none}.view.on{display:block;animation:fade .4s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+/* hero */
+.hero{padding:64px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font:700 clamp(58px,8.6vw,112px)/1.05 "Dancing Script",cursive;color:var(--deep);text-shadow:0 3px 0 rgba(255,255,255,.75)}
+.tag{font:italic 500 clamp(30px,4vw,46px) var(--serif);color:var(--ink);margin:14px 0 0}
+.hero p.lead{font-size:21px;color:var(--mute);max-width:44ch;margin:20px 0 28px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:32px;margin-top:36px}
+.stats b{display:block;font:600 46px var(--serif);color:var(--deep)}
+.stats span{color:var(--mute);font-size:14px}
+.stitch{border:2px dashed var(--lil);border-radius:36px;padding:12px;background:var(--surf);box-shadow:var(--sh);transform:rotate(1.5deg);transition:transform .4s}
+.stitch:hover{transform:rotate(0)}
+.stitch .ph{border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--tint);position:relative}
+.stitch img,.stitch svg{width:100%;height:100%;object-fit:cover;display:block}
+.stitch figcaption{padding:12px 8px 4px;font:600 22px var(--serif);color:var(--deep);display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.stitch figcaption small{font:500 13px var(--sans);color:var(--mute)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stitch{max-width:420px;margin:0 auto}}
+section.blk{padding:56px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.head h2{font-size:clamp(40px,5vw,60px)}
+.head p{margin:6px 0 0;color:var(--mute)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surf);border-radius:999px;padding:7px 15px;font-size:14px;color:var(--mute);transition:.2s}
+.chip:hover{border-color:var(--lil);color:var(--deep)}
+.chip.on{background:var(--deep);border-color:var(--deep);color:#fff}
+:root[data-theme="dark"] .chip.on{color:#17121f}
+/* gallery */
+.grid{columns:4 230px;column-gap:18px}
+.card{break-inside:avoid;margin:0 0 18px;background:var(--surf);border-radius:22px;overflow:hidden;box-shadow:var(--sh);position:relative;transition:transform .25s,box-shadow .25s;border:1px solid var(--line)}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(91,66,160,.2)}
+.card .im{display:block;width:100%;border:0;padding:0;background:var(--tint);cursor:zoom-in}
+.card img{width:100%;height:auto;display:block}
+.card .meta{padding:12px 16px 14px}
+.card h3{font-size:27px}
+.card small{color:var(--lav);font-weight:600;font-size:13px}
+.acts{position:absolute;top:10px;right:10px;display:flex;gap:6px;opacity:0;transition:.2s}
+.card:hover .acts,.card:focus-within .acts{opacity:1}
+@media(hover:none){.acts{opacity:1}}
+.acts button{width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--deep);font-size:15px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.empty{text-align:center;padding:64px 20px;border:2px dashed var(--line);border-radius:28px;color:var(--mute);background:var(--surf)}
+.empty h3{color:var(--deep);font-size:30px;margin-bottom:8px}
+.empty .btn{margin-top:16px}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.tools input,.tools select{background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:11px 18px}
+.tools input{flex:1 1 240px}
+.loader{display:flex;justify-content:center;padding:60px}
+.loader i{width:38px;height:38px;border-radius:50%;border:3px dashed var(--lil);animation:spin 1.2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.cat{text-align:left;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:16px;transition:.2s}
+.cat:hover{border-color:var(--lil);background:var(--tint)}
+.cat b{display:block;font:600 20px var(--serif);color:var(--deep)}
+.cat span{font-size:13px;color:var(--mute)}
+footer{background:color-mix(in srgb,var(--surf) 72%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:40px 0 28px;margin-top:40px}
+footer .wrap{display:flex;gap:32px;justify-content:space-between;flex-wrap:wrap}
+footer a{display:block;color:var(--mute);text-decoration:none;padding:3px 0}
+footer a:hover{color:var(--deep)}
+footer h4{margin:0 0 8px;font:600 28px var(--serif);color:var(--deep)}
+/* modal / lightbox */
+.ov{position:fixed;inset:0;z-index:100;background:rgba(32,22,52,.6);display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px)}
+.ov.on{display:flex;animation:fade .25s}
+.modal{background:var(--surf);border-radius:26px;width:min(560px,100%);max-height:calc(100% - 8px);overflow:auto;padding:28px;box-shadow:var(--sh)}
+.modal h2{font-size:34px;margin-bottom:16px}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-weight:600;font-size:14px;margin-bottom:5px}
+.fld input,.fld select,.fld textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.drop{border:2px dashed var(--lil);border-radius:20px;background:var(--tint);padding:20px;text-align:center;color:var(--mute);cursor:pointer;display:block;overflow:hidden}
+.drop img{max-height:220px;max-width:100%;border-radius:12px;display:block;margin:0 auto 8px}
+.drop input{display:none}
+.err{color:#c0476f;font-size:14px;min-height:20px;margin:6px 0}
+.mrow{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+.lb{flex-direction:column;background:rgba(24,16,40,.92)}
+.lb figure{margin:0;max-width:min(960px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+.lb img{max-width:100%;max-height:68vh;object-fit:contain;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb figcaption{color:#f1eafb;text-align:center;max-width:60ch}
+.lb figcaption h3{font-size:30px}
+.lb figcaption p{margin:4px 0 0;color:#cdbfe6}
+.lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px}
+.lb .nv:hover{background:rgba(255,255,255,.3)}
+.lb .pv{left:14px}.lb .nx{right:14px}
+.lb .x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:20px}
+@media(max-width:600px){.lb .nv{top:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:none}}
+.toasts{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:200;display:flex;flex-direction:column;gap:8px;align-items:center;width:max-content;max-width:92vw}
+.toast{background:var(--deep);color:#fff;padding:12px 20px;border-radius:999px;box-shadow:var(--sh);animation:fade .25s}
+:root[data-theme="dark"] .toast{color:#17121f}
+.toast.bad{background:#c0476f;color:#fff}
+main,footer{position:relative;z-index:1}
+#sky{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.fl{position:absolute;filter:drop-shadow(0 8px 12px rgba(60,30,120,.35));animation:drift 20s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) rotate(var(--r0))}to{transform:translate(var(--dx),var(--dy)) rotate(var(--r1))}}
+.head p,.hero p.lead,.stats span,.tools+.chips{color:#4a3d66}
+.stats span{color:#4a3d66}
+.crow{display:flex;gap:8px;align-items:center;margin:8px 0}
+.crow input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.crow small{color:var(--mute);min-width:18px;text-align:right}
+.cat{font-size:17px}.cat b{font-size:27px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;border:0;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+@media(max-width:760px){.logo{font-size:27px}.logo svg{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#home"><svg width="48" height="48" viewBox="0 0 64 64" aria-hidden="true"><circle cx="30" cy="37" r="24" fill="#8a6fc7"/><g fill="none" stroke="#f7d6e6" stroke-width="2.6" stroke-linecap="round"><path d="M9 31c14 9 31 8 44-3"/><path d="M8 41c14 9 33 8 45-4"/><path d="M16 18c10 10 24 13 36 8"/><path d="M27 14c-3 14 1 30 11 44"/></g><path d="M47 9L22 47" stroke="#5b42a0" stroke-width="6.5" stroke-linecap="round"/><path d="M47 9L22 47" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M47 9c3-6 11-3 8 3" fill="none" stroke="#5b42a0" stroke-width="6" stroke-linecap="round"/><path d="M47 9c3-6 11-3 8 3" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><path d="M50 50c5 3 8 7 6 12" fill="none" stroke="#8a6fc7" stroke-width="3" stroke-linecap="round"/></svg>Hudaa Crochet Gallery</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
+  <div class="links" id="links">
+    <a href="#home" data-v="home">Home</a>
+    <a href="#gallery" data-v="gallery">Gallery</a>
+    <a href="#categories" data-v="categories">Categories</a>
+    <a href="#home" data-wa>WhatsApp</a>
+    <button class="btn sm" id="navUp">Upload design</button>
+  </div>
+</div></nav>
+
+<main>
+<div class="view" id="v-home">
+  <header class="hero"><div class="wrap">
+    <div>
+      <h1>Hudaa Crochet Gallery</h1><p class="tag">Every stitch tells a story.</p>
+      <p class="lead">A quiet corner for handmade crochet: bags, dresses, cardigans, flowers and everything spun in between. Add your own pieces and keep them close.</p>
+      <div class="row"><button class="btn" data-go="gallery">Explore gallery</button><button class="btn ghost" data-up>Upload a design</button></div>
+      <div class="stats"><div><b id="sImgs">0</b><span>designs uploaded</span></div><div><b id="sCats">10</b><span>categories</span></div></div>
+    </div>
+    <figure class="stitch" id="feat"></figure>
+  </div></header>
+  <section class="blk"><div class="wrap">
+    <div class="head"><div><h2>Recently added</h2><p>The latest pieces to join the collection.</p></div><button class="btn ghost sm" data-go="gallery">View all</button></div>
+    <div id="recent"></div>
+  </div></section>
+  <section class="blk" style="padding-top:0"><div class="wrap">
+    <div class="head"><div><h2>Browse by category</h2></div></div>
+    <div class="cats" id="homeCats"></div>
+  </div></section>
+</div>
+
+<div class="view" id="v-gallery"><section class="blk"><div class="wrap">
+  <div class="head"><div><h2>The gallery</h2><p id="count"></p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost sm" data-cats>Manage categories</button><button class="btn sm" data-up>Upload design</button></div></div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search by title or keyword" aria-label="Search">
+    <select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="az">A to Z</option></select>
+    <button class="btn ghost sm" id="clear">Clear filters</button>
+  </div>
+  <div class="chips" id="chips" style="margin-bottom:24px"></div>
+  <div id="gal"></div>
+</div></section></div>
+
+<div class="view" id="v-categories"><section class="blk"><div class="wrap">
+  <div class="head"><div><h2>Categories</h2><p>Pick one to see only those pieces.</p></div><button class="btn ghost sm" data-cats>Manage categories</button></div>
+  <div class="cats" id="catPage"></div>
+</div></section></div>
+</main>
+
+<footer><div class="wrap">
+  <div><h4>Hudaa Crochet Gallery</h4><p style="color:var(--mute);max-width:32ch;margin:0">Handmade pieces, kept in one place.</p></div>
+  <div><h4>Explore</h4><a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#categories">Categories</a></div>
+  <div><h4>Follow</h4><a href="#home" data-wa>WhatsApp</a><a href="#home" data-soc>Instagram</a><a href="#home" data-soc>Pinterest</a><a href="#home" data-soc>Etsy</a></div>
+</div></footer>
+
+<div class="ov" id="formOv"><form class="modal" id="form" novalidate>
+  <h2 id="formTitle">Upload a design</h2>
+  <label class="drop" id="drop"><div id="dropTxt">Choose a JPG, PNG or WEBP image (up to 5 MB)</div><input type="file" id="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp"></label>
+  <div class="err" id="err" role="alert"></div>
+  <div class="fld"><label for="t">Title</label><input id="t" maxlength="80" placeholder="Lilac market tote"></div>
+  <div class="fld"><label for="c">Category</label><select id="c"></select></div>
+  <div class="fld"><label for="nc">Or create a new category</label><input id="nc" maxlength="40" placeholder="e.g. Wedding Pieces"></div>
+  <div class="fld"><label for="d">Description and keywords</label><textarea id="d" rows="3" maxlength="400" placeholder="Yarn, stitch, size, who it is for"></textarea></div>
+  <div class="mrow"><button type="button" class="btn ghost" id="cancel">Cancel</button><button class="btn" id="save">Upload</button></div>
+</form></div>
+
+<div class="ov" id="delOv"><div class="modal" style="width:min(420px,100%)">
+  <h2>Delete this design?</h2><p id="delTxt" style="color:var(--mute)"></p>
+  <div class="mrow"><button class="btn ghost" id="delNo">Keep it</button><button class="btn danger" id="delYes">Delete</button></div>
+</div></div>
+
+<div class="ov" id="catOv"><div class="modal"><h2>Manage categories</h2><p style="color:var(--mute);margin:-8px 0 14px">Add, rename or delete. Deleting a category moves its photos to Other Creations.</p><div class="crow"><input id="newCat" maxlength="40" placeholder="New category name" aria-label="New category name"><button class="btn sm" id="addCat" type="button">Add</button></div><div id="catList"></div><div class="mrow"><button class="btn" id="catDone" type="button">Done</button></div></div></div>
+<div class="ov lb" id="lb" aria-modal="true" role="dialog">
+  <button class="x" id="lbX" aria-label="Close">✕</button>
+  <button class="nv pv" id="lbP" aria-label="Previous">‹</button>
+  <figure id="lbF"><img id="lbI" alt=""><figcaption><h3 id="lbT"></h3><p id="lbC" style="font-weight:600"></p><p id="lbD"></p></figcaption></figure>
+  <button class="nv nx" id="lbN" aria-label="Next">›</button>
+</div>
+<button class="wa" data-wa aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-2c1.9 1 4 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.2c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.9 1.2 1.3-3.8-.3-.4a10.2 10.2 0 0 1-1.6-5.5C5.3 10.2 10.1 5.5 16 5.5s10.7 4.7 10.7 10.5S21.9 26.2 16 26.2zm5.9-7.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.3 3.4 1.4 3.6c.2.2 2.5 3.9 6.1 5.4.9.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg></button>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script>
+const DEF=["Bags","Flowers","Home Decor","Dresses","Leg Wears","Arm Wears","Toys","Amigurumi","Baby Clothes","Other Creations"];
+let CATS=(()=>{try{const s=JSON.parse(localStorage.getItem("hudaa-cats"));if(Array.isArray(s)&&s.length)return s}catch(e){}return[...DEF]})();
+function saveCats(){try{localStorage.setItem("hudaa-cats",JSON.stringify(CATS))}catch(e){}}
+function icon(c){const s=c.toLowerCase();return /bag|tote|purse/.test(s)?"👜":/flower|bloom/.test(s)?"🌸":/home|decor|house/.test(s)?"🏡":/dress|gown/.test(s)?"👗":/leg|sock|boot/.test(s)?"🧦":/arm|glove|mitt|sleeve/.test(s)?"🧤":/amigurumi|bunny|animal/.test(s)?"🐰":/toy/.test(s)?"🧸":/baby/.test(s)?"🍼":/hat|cap|beanie/.test(s)?"👒":"✨"}
+const OK=["image/jpeg","image/png","image/webp"],MAX=5*1024*1024;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let items=[],loaded=false,state={q:"",cat:"",sort:"new"},editId=null,delId=null,lbList=[],lbIdx=0,pending=null,urls={};
+
+/* IndexedDB */
+let dbp=new Promise((res,rej)=>{try{const r=indexedDB.open("crochet-gallery",1);r.onupgradeneeded=()=>r.result.createObjectStore("items",{keyPath:"id"});r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}});
+const tx=async(mode,fn)=>{const db=await dbp;return new Promise((res,rej)=>{const t=db.transaction("items",mode),s=t.objectStore("items"),q=fn(s);t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error)})};
+const putItem=i=>tx("readwrite",s=>s.put(i)),delItem=id=>tx("readwrite",s=>s.delete(id)),allItems=()=>tx("readonly",s=>s.getAll());
+const url=i=>urls[i.id]||(urls[i.id]=URL.createObjectURL(i.blob));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function toast(msg,bad){const e=document.createElement("div");e.className="toast"+(bad?" bad":"");e.textContent=msg;$("#toasts").append(e);setTimeout(()=>e.remove(),3200)}
+
+/* routing */
+function route(){
+  const h=(location.hash||"#home").slice(1);const v=["home","gallery","categories"].includes(h)?h:"home";
+  $$(".view").forEach(e=>e.classList.toggle("on",e.id==="v-"+v));
+  $$(".links a").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
+  $("#links").classList.remove("open");$("#burger").setAttribute("aria-expanded","false");
+  window.scrollTo(0,0);
+}
+function go(v){location.hash=v;if((location.hash||"#home").slice(1)===v)route()}
+addEventListener("hashchange",route);
+
+/* cards */
+function card(i,list){
+  const el=document.createElement("article");el.className="card";
+  el.innerHTML=`<button class="im" aria-label="Open ${esc(i.title)}"><img src="${url(i)}" alt="${esc(i.title)}" loading="lazy"></button>
+  <div class="acts"><button data-e aria-label="Edit ${esc(i.title)}" title="Edit">✎</button><button data-d aria-label="Delete ${esc(i.title)}" title="Delete">🗑</button></div>
+  <div class="meta"><h3>${esc(i.title)}</h3><small>${esc(i.cat)}</small></div>`;
+  el.querySelector(".im").onclick=()=>openLb(list,list.indexOf(i));
+  el.querySelector("[data-e]").onclick=()=>openForm(i);
+  el.querySelector("[data-d]").onclick=()=>askDel(i);
+  return el;
+}
+function empty(msg,btn){const d=document.createElement("div");d.className="empty";d.innerHTML=`<h3>${msg[0]}</h3><div>${msg[1]}</div>${btn?'<button class="btn" data-up>Upload a design</button>':""}`;return d}
+
+function filtered(){
+  const q=state.q.trim().toLowerCase();
+  let l=items.filter(i=>(!state.cat||i.cat===state.cat)&&(!q||(i.title+" "+i.desc+" "+i.cat).toLowerCase().includes(q)));
+  l.sort(state.sort==="az"?(a,b)=>a.title.localeCompare(b.title):(a,b)=>b.created-a.created);return l;
+}
+const counts=()=>CATS.map(c=>[c,items.filter(i=>i.cat===c).length]);
+
+function render(){
+  $("#sImgs").textContent=items.length;$("#sCats").textContent=CATS.length;
+  // featured
+  const latest=[...items].sort((a,b)=>b.created-a.created),f=$("#feat");
+  f.innerHTML=latest[0]?`<div class="ph"><img src="${url(latest[0])}" alt="${esc(latest[0].title)}"></div><figcaption>${esc(latest[0].title)}<small>${esc(latest[0].cat)}</small></figcaption>`
+  :`<div class="ph"><svg viewBox="0 0 200 250" aria-hidden="true"><defs><pattern id="st" width="14" height="18" patternUnits="userSpaceOnUse"><path d="M7 2 L11 9 L7 16 L3 9Z" fill="none" stroke="#b9a3e3" stroke-width="2.2" stroke-linejoin="round"/></pattern></defs><rect width="200" height="250" fill="#f7d6e6"/><rect width="200" height="250" fill="url(#st)"/><circle cx="100" cy="125" r="46" fill="#fff" opacity=".9"/><g fill="#e9a9c7">${[0,72,144,216,288].map(a=>`<circle cx="100" cy="${125-24}" r="15" transform="rotate(${a} 100 125)"/>`).join("")}</g><circle cx="100" cy="125" r="12" fill="#8a6fc7"/></svg></div><figcaption>Your first piece goes here<small>Upload to feature it</small></figcaption>`;
+  // recent
+  const r=$("#recent");r.innerHTML="";
+  if(!loaded)r.innerHTML='<div class="loader"><i></i></div>';
+  else if(!items.length)r.append(empty(["Nothing here yet","Upload your first crochet photo and it will appear here."],true));
+  else{const g=document.createElement("div");g.className="grid";latest.slice(0,8).forEach(i=>g.append(card(i,latest.slice(0,8))));r.append(g)}
+  // categories
+  const cc=counts();
+  const mk=()=>cc.map(([c,n])=>`<button class="cat" data-cat="${esc(c)}"><b>${icon(c)} ${esc(c)}</b><span>${n} ${n===1?"design":"designs"}</span></button>`).join("");
+  $("#homeCats").innerHTML=mk();$("#catPage").innerHTML=mk();
+  $$("[data-cat]").forEach(b=>b.onclick=()=>{state.cat=b.dataset.cat;go("gallery");render()});
+  // chips
+  $("#chips").innerHTML=`<button class="chip ${state.cat?"":"on"}" data-c="">All</button>`+cc.map(([c,n])=>`<button class="chip ${state.cat===c?"on":""}" data-c="${esc(c)}">${icon(c)} ${esc(c)} (${n})</button>`).join("");
+  $$(".chip").forEach(b=>b.onclick=()=>{state.cat=b.dataset.c;render()});
+  // gallery
+  const gal=$("#gal"),l=filtered();gal.innerHTML="";
+  $("#count").textContent=loaded?`${l.length} of ${items.length} designs${state.cat?" in "+state.cat:""}`:"";
+  if(!loaded)gal.innerHTML='<div class="loader"><i></i></div>';
+  else if(!items.length)gal.append(empty(["The gallery is empty","Add your first design to start the collection."],true));
+  else if(!l.length)gal.append(empty(["No matches","Try a different word or clear the filters."],false));
+  else{const g=document.createElement("div");g.className="grid";l.forEach(i=>g.append(card(i,l)));gal.append(g)}
+  $("#q").value=state.q;$("#sort").value=state.sort;
+}
+
+/* upload / edit */
+function openForm(item){
+  editId=item?item.id:null;pending=null;$("#err").textContent="";
+  $("#formTitle").textContent=item?"Edit design":"Upload a design";$("#save").textContent=item?"Save changes":"Upload";
+  $("#c").innerHTML=CATS.map(c=>`<option>${esc(c)}</option>`).join("");$("#nc").value="";
+  $("#t").value=item?item.title:"";$("#d").value=item?item.desc:"";$("#c").value=item?item.cat:CATS[0];$("#file").value="";
+  setPrev(item?url(item):null,item?"Click to replace the photo":"Choose a JPG, PNG or WEBP image (up to 5 MB)");
+  $("#formOv").classList.add("on");setTimeout(()=>$("#t").focus(),50);
+}
+function setPrev(src,txt){$("#drop").querySelector("#dropTxt").innerHTML=(src?`<img src="${src}" alt="Preview">`:"")+esc(txt)}
+const closeForm=()=>$("#formOv").classList.remove("on");
+$("#file").onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  if(!OK.includes(f.type)){$("#err").textContent="That file type isn’t supported. Use JPG, PNG or WEBP.";e.target.value="";pending=null;return}
+  if(f.size>MAX){$("#err").textContent="That image is over 5 MB. Choose a smaller one.";e.target.value="";pending=null;return}
+  $("#err").textContent="";pending=f;setPrev(URL.createObjectURL(f),f.name);
+  if(!$("#t").value)$("#t").value=f.name.replace(/\.[^.]+$/,"").replace(/[-_]+/g," ");
+};
+$("#form").onsubmit=async e=>{
+  e.preventDefault();const title=$("#t").value.trim();
+  if(!editId&&!pending)return $("#err").textContent="Choose an image to upload.";
+  if(!title)return $("#err").textContent="Add a title for this design.";
+  let cat=$("#c").value;const nc=$("#nc").value.trim();if(nc){const ex=CATS.find(c=>c.toLowerCase()===nc.toLowerCase());cat=ex||nc;if(!ex){CATS.push(nc);saveCats()}}
+  try{
+    if(editId){const i=items.find(x=>x.id===editId);Object.assign(i,{title,desc:$("#d").value.trim(),cat});
+      if(pending){i.blob=pending;delete urls[i.id]}await putItem(i);toast("Changes saved")}
+    else{const i={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()),title,desc:$("#d").value.trim(),cat,created:Date.now(),blob:pending};
+      await putItem(i);items.push(i);toast("Design uploaded")}
+    closeForm();render();
+  }catch(x){$("#err").textContent="Couldn’t save this design. Your browser storage may be full or blocked."}
+};
+$("#cancel").onclick=closeForm;
+
+/* delete */
+function askDel(i){delId=i.id;$("#delTxt").textContent=`“${i.title}” will be removed from your gallery. This can’t be undone.`;$("#delOv").classList.add("on")}
+$("#delNo").onclick=()=>$("#delOv").classList.remove("on");
+$("#delYes").onclick=async()=>{try{await delItem(delId);items=items.filter(i=>i.id!==delId);delete urls[delId];toast("Design deleted");render()}catch(e){toast("Couldn’t delete this design",1)}$("#delOv").classList.remove("on")};
+
+/* lightbox */
+function openLb(list,i){lbList=list;lbIdx=i;showLb();$("#lb").classList.add("on");$("#lbX").focus()}
+function showLb(){const i=lbList[lbIdx];$("#lbI").src=url(i);$("#lbI").alt=i.title;$("#lbT").textContent=i.title;$("#lbC").textContent=i.cat;$("#lbD").textContent=i.desc;
+  const one=lbList.length<2;$("#lbP").hidden=$("#lbN").hidden=one}
+const step=d=>{lbIdx=(lbIdx+d+lbList.length)%lbList.length;showLb()};
+$("#lbP").onclick=e=>{e.stopPropagation();step(-1)};$("#lbN").onclick=e=>{e.stopPropagation();step(1)};
+const closeLb=()=>$("#lb").classList.remove("on");
+$("#lbX").onclick=closeLb;
+$("#lb").onclick=e=>{if(e.target.tagName!=="IMG"&&!e.target.closest("figcaption"))closeLb()};
+let tx0=null;$("#lb").addEventListener("touchstart",e=>tx0=e.touches[0].clientX,{passive:true});
+$("#lb").addEventListener("touchend",e=>{if(tx0===null)return;const d=e.changedTouches[0].clientX-tx0;if(Math.abs(d)>60)step(d<0?1:-1);tx0=null});
+addEventListener("keydown",e=>{
+  if(e.key==="Escape"){closeLb();closeForm();$("#delOv").classList.remove("on");$("#catOv").classList.remove("on")}
+  if($("#lb").classList.contains("on")){if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)}
+});
+[$("#formOv"),$("#delOv"),$("#catOv")].forEach(o=>o.onclick=e=>{if(e.target===o)o.classList.remove("on")});
+
+const WA=""; /* WhatsApp number with country code, digits only, e.g. 2348012345678 */
+const WA_MSG="Hello Hudaa, I saw your crochet gallery and I would like to enquire.";
+/* category manager */
+function mgr(){const l=$("#catList");l.innerHTML="";CATS.forEach(c=>{const n=items.filter(i=>i.cat===c).length,r=document.createElement("div");r.className="crow";
+  r.innerHTML=`<span>${icon(c)}</span><input value="${esc(c)}" maxlength="40" aria-label="Category name"><small>${n}</small><button type="button" class="btn ghost sm" data-s>Save</button><button type="button" class="btn ghost sm" data-x>Delete</button>`;
+  r.querySelector("[data-s]").onclick=()=>renameCat(c,r.querySelector("input").value.trim());
+  const x=r.querySelector("[data-x]");x.onclick=()=>{if(x.dataset.arm)delCat(c);else{x.dataset.arm="1";x.textContent="Sure?";setTimeout(()=>{x.dataset.arm="";x.textContent="Delete"},3000)}};l.append(r)})}
+async function renameCat(o,nw){if(!nw)return toast("Enter a category name",1);if(nw===o)return;
+  if(CATS.some(c=>c!==o&&c.toLowerCase()===nw.toLowerCase()))return toast("That category already exists",1);
+  CATS[CATS.indexOf(o)]=nw;const m=items.filter(i=>i.cat===o);m.forEach(i=>i.cat=nw);await Promise.all(m.map(putItem));if(state.cat===o)state.cat=nw;saveCats();toast("Category renamed");mgr();render()}
+async function delCat(c){if(CATS.length<2)return toast("Keep at least one category",1);CATS=CATS.filter(x=>x!==c);
+  const fb=CATS.includes("Other Creations")?"Other Creations":CATS[0],m=items.filter(i=>i.cat===c);m.forEach(i=>i.cat=fb);await Promise.all(m.map(putItem));
+  if(state.cat===c)state.cat="";saveCats();toast(m.length?`Category deleted. ${m.length} moved to ${fb}`:"Category deleted");mgr();render()}
+function addCat(){const v=$("#newCat").value.trim();if(!v)return toast("Enter a category name",1);
+  if(CATS.some(c=>c.toLowerCase()===v.toLowerCase()))return toast("That category already exists",1);CATS.push(v);saveCats();$("#newCat").value="";toast("Category added");mgr();render()}
+$("#addCat").onclick=addCat;$("#newCat").onkeydown=e=>{if(e.key==="Enter")addCat()};
+$("#catDone").onclick=()=>{$("#catOv").classList.remove("on");if($("#formOv").classList.contains("on")){const v=$("#c").value;$("#c").innerHTML=CATS.map(c=>`<option>${esc(c)}</option>`).join("");if(CATS.includes(v))$("#c").value=v}};
+
+/* flying crochet */
+const FLY={
+yarn:'<circle cx="32" cy="34" r="20" fill="currentColor"/><path d="M14 30c10 6 26 6 36-2M13 38c11 6 28 6 38-3M20 19c8 8 20 10 28 6" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/><path d="M48 48c6 4 8 8 4 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+hook:'<path d="M32 50V14c0-7 9-7 9 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><rect x="26" y="36" width="12" height="26" rx="6" fill="currentColor"/>',
+flower:'<g fill="currentColor">'+[0,72,144,216,288].map(a=>`<circle cx="32" cy="15" r="12" transform="rotate(${a} 32 32)"/>`).join("")+'</g><circle cx="32" cy="32" r="8" fill="#fff" fill-opacity=".85"/>',
+granny:'<rect x="6" y="6" width="52" height="52" rx="8" fill="currentColor"/><rect x="15" y="15" width="34" height="34" rx="5" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/><rect x="24" y="24" width="16" height="16" rx="3" fill="#fff" fill-opacity=".7"/>',
+heart:'<path d="M32 58C6 40 4 20 17 13c7-3 13 1 15 7 2-6 8-10 15-7 13 7 11 27-15 45z" fill="currentColor"/>',
+bunny:'<ellipse cx="24" cy="14" rx="6" ry="14" fill="currentColor"/><ellipse cx="40" cy="14" rx="6" ry="14" fill="currentColor"/><circle cx="32" cy="42" r="20" fill="currentColor"/><circle cx="25" cy="40" r="2.5" fill="#2d2540"/><circle cx="39" cy="40" r="2.5" fill="#2d2540"/><path d="M29 47q3 3 6 0" stroke="#2d2540" fill="none" stroke-linecap="round" stroke-width="2"/>',
+chain:'<g fill="none" stroke="currentColor" stroke-width="5"><ellipse cx="14" cy="32" rx="11" ry="7"/><ellipse cx="32" cy="32" rx="11" ry="7"/><ellipse cx="50" cy="32" rx="11" ry="7"/></g>',
+bag:'<path d="M20 26c0-18 24-18 24 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><rect x="8" y="24" width="48" height="34" rx="9" fill="currentColor"/><path d="M8 38h48M8 48h48" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>'};
+Object.assign(FLY,{
+yarn:'<circle cx="30" cy="34" r="22" fill="currentColor"/><g fill="none" style="stroke:var(--d)" stroke-width="2.4" stroke-linecap="round" stroke-opacity=".75"><path d="M9 30c12 8 31 8 42-2"/><path d="M9 39c13 8 32 8 42-4"/><path d="M13 21c10 9 27 12 38 5"/><path d="M23 13c-4 14 0 30 12 44"/><path d="M37 12c5 12 4 28-4 44"/></g><path d="M45 51c8 1 12 6 9 10-3 3-7-1-3-4" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>',
+hook:'<g transform="rotate(28 32 32)"><path d="M32 42V12c0-8 9-7 8 0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><rect x="25" y="36" width="14" height="26" rx="7" fill="currentColor"/><path d="M28 46h8M28 51h8M28 56h8" style="stroke:var(--d)" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/></g>',
+bag:'<path d="M20 22c0-16 24-16 24 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M7 24h50l-5 34a5 5 0 0 1-5 4H17a5 5 0 0 1-5-4z" fill="currentColor"/><g fill="none" style="stroke:var(--d)" stroke-opacity=".75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 32l4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4"/><path d="M14 42l4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4"/><path d="M16 52l4 4 4-4 4 4 4-4 4 4 4-4 4 4"/></g>',
+beanie:'<circle cx="32" cy="9" r="8" fill="currentColor"/><path d="M9 46C9 27 19 16 32 16s23 11 23 30z" fill="currentColor"/><rect x="6" y="44" width="52" height="16" rx="8" fill="currentColor"/><g fill="none" style="stroke:var(--d)" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"><path d="M32 19v22M22 22c-3 8-3 15-2 20M42 22c3 8 3 15 2 20"/><path d="M14 48v8M21 48v8M28 48v8M35 48v8M42 48v8M49 48v8"/></g>'});
+(function(){const sky=$("#sky"),cols=[["#6a4bc2",.95,"#fff"],["#e0589a",.95,"#fff"],["#ffffff",.98,"#7a58c9"],["#f78fc3",.95,"#fff"],["#4b2f94",.88,"#f7d6e6"],["#ffe3f1",.98,"#d0529a"]],keys=["yarn","bag","beanie","hook","yarn","flower","beanie","granny","bag","bunny","hook","heart","yarn","chain"],n=innerWidth<700?16:34;
+  for(let k=0;k<n;k++){const [c,o,d]=cols[k%cols.length],s=56+Math.random()*74,e=document.createElement("div");e.className="fl";
+    e.style.cssText=`left:${Math.random()*94}%;top:${Math.random()*94}%;width:${s}px;height:${s}px;color:${c};--d:${d};opacity:${o};--dx:${(Math.random()-.5)*180}px;--dy:${(Math.random()-.5)*220}px;--r0:${Math.random()*60-30}deg;--r1:${Math.random()*120-60}deg;animation-duration:${14+Math.random()*18}s;animation-delay:-${Math.random()*20}s`;
+    e.innerHTML=`<svg viewBox="0 0 64 64" width="100%" height="100%">${FLY[keys[k%keys.length]]}</svg>`;sky.append(e)}})();
+
+/* wiring */
+document.addEventListener("click",e=>{
+  if(e.target.closest("[data-up]"))openForm();
+  if(e.target.closest("[data-cats]")){mgr();$("#catOv").classList.add("on")}
+  const g=e.target.closest("[data-go]");if(g)go(g.dataset.go);
+  if(e.target.closest("[data-wa]")){e.preventDefault();if(!WA)toast("WhatsApp number coming soon");else window.open(`https://wa.me/${WA}?text=${encodeURIComponent(WA_MSG)}`,"_blank","noopener")}
+  if(e.target.closest("[data-soc]")){e.preventDefault();toast("Social links coming soon")}
+});
+$("#navUp").onclick=()=>openForm();
+$("#burger").onclick=()=>{const o=$("#links").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)};
+$("#q").oninput=e=>{state.q=e.target.value;render();$("#q").focus()};
+$("#sort").onchange=e=>{state.sort=e.target.value;render()};
+$("#clear").onclick=()=>{state={q:"",cat:"",sort:"new"};render();toast("Filters cleared")};
+
+route();render();
+dbp.then(()=>allItems()).then(r=>{items=r||[];items.forEach(i=>{if(!CATS.includes(i.cat))CATS.push(i.cat)})}).catch(()=>toast("Saved images are unavailable in this browser",1)).finally(()=>{loaded=true;render()});
+</script>
+</body>
+</html>
